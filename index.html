@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>計數器</title>
+</head>
+<body>
+
+  <!-- 顯示數字的區域 -->
+  <p id="number">0</p>
+
+  <!-- 加 1 與減 1 的按鈕，直接透過 onclick 呼叫函式 -->
+  <button onclick="addOne()">+</button>
+  <button onclick="minusOne()">-</button>
+
+  <script>
+    // 宣告變數記錄目前的數字
+    let count = 0;
+
+    // 定義按鈕點擊時要執行的函式
+    function addOne() {
+      count = count + 1;
+      document.getElementById("number").textContent = count;
+    }
+
+    function minusOne() {
+      count = count - 1;
+      document.getElementById("number").textContent = count;
+    }
+  </script>
+
+</body>
+</html>
